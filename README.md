@@ -4,11 +4,13 @@ Official distribution channel for **JDM** and **JTM** on Windows, macOS and Linu
 
 [Browse published versions](https://github.com/Jenzo0/jenzo-download-manager-releases/releases)
 
+<!-- jdm-release:start -->
 ## v1.1.3 is in testing
 
 No v1.1.3 installer or automatic update is available yet. Only use files attached to a published release. If the list is empty, keep your current installation.
 
 This version is being tested for repeated Download File windows and links that work only as a single transfer. If a site still requires browser verification, check your browser’s Downloads list before trying again.
+<!-- jdm-release:end -->
 
 ## Choose a download
 
@@ -23,7 +25,7 @@ Browser extensions are distributed as separate Chromium and Firefox ZIP files. U
 
 ## Updates
 
-If your current version checks the previous release channel, manually install the first version from this channel once. Use the same installation type and keep your existing data directory.
+Moving from v1.1.0 or another build that uses the old update feed? Download the first published installer from this channel, keep the same installation type and use your existing data directory.
 
 Windows Setup, macOS and Linux AppImage installations check for updates automatically when enabled. The app verifies the update signature before installation. Portable, MSI, DEB and RPM installations use the release page or their package manager.
 
