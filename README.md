@@ -4,6 +4,12 @@ Official distribution channel for **JDM** and **JTM** on Windows, macOS and Linu
 
 [Browse published versions](https://github.com/Jenzo0/jenzo-download-manager-releases/releases)
 
+## v1.1.3 is in testing
+
+No v1.1.3 installer or automatic update is available yet. Only use files attached to a published release. If the list is empty, keep your current installation.
+
+This version is being tested for repeated Download File windows and links that work only as a single transfer. If a site still requires browser verification, check your browser’s Downloads list before trying again.
+
 ## Choose a download
 
 | System | Recommended package | Other options |
@@ -13,7 +19,7 @@ Official distribution channel for **JDM** and **JTM** on Windows, macOS and Linu
 | macOS, Intel | x64 DMG | |
 | Linux, x86-64 | AppImage | DEB or RPM |
 
-Browser extensions are available as separate Chromium and Firefox ZIP files. Use the installer assets under **Releases**. GitHub’s automatically generated repository archives contain this page only.
+Browser extensions are distributed as separate Chromium and Firefox ZIP files. Use the installer assets under **Releases**. GitHub’s automatically generated repository archives contain this page only.
 
 ## Updates
 
