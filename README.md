@@ -5,11 +5,11 @@ Official distribution channel for **JDM** and **JTM** on Windows, macOS and Linu
 [Browse published versions](https://github.com/Jenzo0/jenzo-download-manager-releases/releases)
 
 <!-- jdm-release:start -->
-## v1.1.3 is in testing
+## Download v1.1.3
 
-No v1.1.3 installer or automatic update is available yet. Only use files attached to a published release. If the list is empty, keep your current installation.
+[Windows x64 installer](https://github.com/Jenzo0/jenzo-download-manager-releases/releases/download/v1.1.3/Jenzo.Download.Manager_1.1.3_x64-setup.exe) · [All platforms and browser extensions](https://github.com/Jenzo0/jenzo-download-manager-releases/releases/tag/v1.1.3) · [SHA-256 checksums](https://github.com/Jenzo0/jenzo-download-manager-releases/releases/download/v1.1.3/SHA256SUMS.txt)
 
-This version is being tested for repeated Download File windows and links that work only as a single transfer. If a site still requires browser verification, check your browser’s Downloads list before trying again.
+If your previous version uses the old update feed, install this version manually once.
 <!-- jdm-release:end -->
 
 ## Choose a download
